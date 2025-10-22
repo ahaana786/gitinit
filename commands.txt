@@ -1,0 +1,119 @@
+command!
+
+#to know the version
+git -v
+
+#to remove directory 
+rmdir directory name
+
+#to make directory 
+mkdir directory name
+
+#to see the list of files
+ls
+
+#to see the path
+pwd
+
+#to move to the previous directory
+cd ..
+
+#to create a file
+touch file name
+
+#to modify the file
+vi file name.extention
+
+#to remove file
+rm file name.extention
+
+#to go to insert mode in vi
+i
+
+#to save modifications in file
+:w
+
+#to quit without saving modifications in file
+:q
+
+#to save and quit modifications in file
+:wq
+
+#to create an empty repository
+git init
+
+#to know the status of git
+git status
+
+#to know git log or commit ids
+git log
+
+
+#to know commit ids in short
+git log --oneline
+
+#to add file to tracking stage
+git add file name.extention
+
+#to commit a file
+git commit -m "messege"
+
+#to see modifications in the staged file
+git diff --staged
+
+#to see modifications in the untracked file
+git diff
+
+#to restore staged file
+git restore --staged
+
+#to restore untracked file
+git restore
+
+#to add file to stash 
+git stash
+
+#to remove file from stash
+git statsh pop
+
+#to add origin
+git remote add origin
+
+#to remove origin
+git remote remove origin
+
+#to move from master brancg to main branch 
+git branch -M main
+
+#to push from local to remote
+git push origin main
+
+#to move back one commit
+fit revert head
+
+#to reset all commits without leaving history
+gur reset -m "messege"
+
+#to pull
+git pull url
+
+#to push
+git pushigin main
+
+#to clone 
+git clone url.
+
+#to create branch
+git branch branch name
+
+#to move to that branch
+git checkout branch name
+
+#to remove branch if merged
+git branch -d branch name
+
+#to delete branch which is unmerged
+git branch -D branch name
+
+
+
